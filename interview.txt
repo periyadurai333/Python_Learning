@@ -1,0 +1,25 @@
+app = Flask(__name__)
+
+@app.route('/csv-validation')
+Class Validation():
+  def get(self):
+    payload = api.payload
+    try:
+      pd.read_csv(payload['file'])
+    catch Exception as err:
+      raise 400, {'Status': 'File format not allowed'}
+
+    if (payload['file_name'].endswith('.csv'))
+      return 200, {'status': 'Success'}
+    else:
+      raise 400, {'Status': 'File format not allowed'}
+
+
+
+
+10 20 30 40 50
+
+
+
+employee name, slaary, dep
+select top 1 in(select top 5 employee_name from table order by salary desc) order by salary asc
